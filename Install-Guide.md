@@ -7,7 +7,6 @@ Before continuing with this guide, make sure you have the following installed:
 * [git](https://git-scm.com/)
 * [node.js](https://nodejs.org)
 * [Yarn](https://yarnpkg.com)
-* [preact-cli](https://github.com/developit/preact-cli)
 
 If you do not, install them in the order as outlined above. Links to installation instructions are included.
 
@@ -28,10 +27,10 @@ $ yarn install
 
 ## Test your installation
 
-To run a local development version of SEAMan, run the following command from inside your `seaman` folder. This will start up a live-updating development server on [http://localhost:8080](http://localhost:8080).
+To run a local development version of SEAMan, run the following command from inside your `seaman` folder. This will start up a live-updating development server on <http://localhost:8080>.
 
 ```sh
-$ preact watch
+$ yarn dev
 ```
 
 ## Create a production build
@@ -39,7 +38,7 @@ $ preact watch
 Once development is done, all your changes are committed and whatnot, create a production build to verify whether all your changes work.
 
 ```sh
-$ preact serve
+$ yarn serve
 ```
 
-The above command will compile the files and start a production server for you to check the build out. If all you want is to build, run `preact build` instead.
+The above command will compile the files and start a production server for you to check the build out. If all you want is to build, run `yarn build` instead.
