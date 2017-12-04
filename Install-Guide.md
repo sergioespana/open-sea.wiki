@@ -1,4 +1,4 @@
-These instructions will guide you through the process of setting up a SEAMan clone for the first time.
+These instructions will guide you through the process of setting up a openSEA clone for the first time.
 
 ## Prerequisites
 
@@ -15,19 +15,19 @@ If you do not, install them in the order as outlined above. Links to installatio
 Clone the git repository available here on GitHub.
 
 ```sh
-$ git clone https://github.com/nielsrowinbik/seaman
+$ git clone https://github.com/nielsrowinbik/open-sea
 ```
 
 Once this is done, you will need to install dependencies.
 
 ```sh
-$ cd seaman
+$ cd open-sea
 $ yarn install
 ```
 
 ## Test your installation
 
-To run a local development version of SEAMan, run the following command from inside your `seaman` folder. This will start up a live-updating development server on <http://localhost:8080>.
+To run a local development version of openSEA, run the following command from inside your `open-sea` folder. This will start up a live-updating development server on <http://localhost:8080>.
 
 ```sh
 $ yarn dev
