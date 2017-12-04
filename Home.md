@@ -1,8 +1,8 @@
-An important requirement for SEAMan was that it were to be open source. We're inviting the public to submit code to help improve the tool.
+An important requirement for openSEA was that it were to be open source. We're inviting the public to submit code to help improve the tool.
 
-## Install SEAMan
+## Install openSEA
 
-Refer to our [Install Guide](https://github.com/nielsrowinbik/seaman/wiki/Install-Guide) for instructions on how to get started with development on SEAMan.
+Refer to our [Install Guide](https://github.com/nielsrowinbik/open-sea/wiki/Install-Guide) for instructions on how to get started with development on openSEA.
 
 ## Change SEAMan
 
